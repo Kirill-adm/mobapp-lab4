@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Утверждения</string>
+    <string name="affirmation1">Я справляюсь с любой задачей, если разобью её на шаги.</string>
+    <string name="affirmation2">Сегодня я выбираю спокойствие вместо спешки.</string>
+    <string name="affirmation3">Мой прогресс важнее чужого идеала.</string>
+    <string name="affirmation4">Ошибки — это данные, а не приговор.</string>
+</resources>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Темы</string>
+    <string name="architecture">Архитектура</string>
+    <string name="crafts">Ремёсла</string>
+    <string name="business">Бизнес</string>
+    <string name="culinary">Кулинария</string>
+    <string name="design">Дизайн</string>
+    <string name="fashion">Мода</string>
+    <string name="film">Кино</string>
+    <string name="gaming">Игры</string>
+    <string name="drawing">Рисование</string>
+    <string name="lifestyle">Стиль жизни</string>
+    <string name="music">Музыка</string>
+    <string name="painting">Живопись</string>
+    <string name="photography">Фотография</string>
+    <string name="tech">Технологии</string>
+</resources>
